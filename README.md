@@ -1,5 +1,7 @@
 # BlackFox Profile Builder · SketchUp 1.0.0
 
+![BlackFox Profile Builder for SketchUp](docs/profile-builder-banner.png)
+
 A free, open-source Ruby extension for SketchUp. No account, network, subscription, payment or separate runtime required.
 
 ## Install (Windows/macOS)
