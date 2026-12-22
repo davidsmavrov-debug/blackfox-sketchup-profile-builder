@@ -1,0 +1,1280 @@
+{
+  "version": "26.1.189",
+  "catalog": 10531,
+  "libraries": 83,
+  "straight_samples": 249,
+  "passed": 254,
+  "failures": [
+
+  ],
+  "results": [
+    [
+      "Europe · CHS-CF",
+      "CHS 21.3x1.5",
+      "PASS"
+    ],
+    [
+      "Europe · CHS-CF",
+      "CHS 114.3x8",
+      "PASS"
+    ],
+    [
+      "Europe · CHS-CF",
+      "CHS 508x10",
+      "PASS"
+    ],
+    [
+      "Europe · CHS-HF",
+      "CHS 33.7x2.3",
+      "PASS"
+    ],
+    [
+      "Europe · CHS-HF",
+      "CHS 168.3x12.5",
+      "PASS"
+    ],
+    [
+      "Europe · CHS-HF",
+      "CHS 406.4x16",
+      "PASS"
+    ],
+    [
+      "Europe · FLAT",
+      "FLAT 160x5",
+      "PASS"
+    ],
+    [
+      "Europe · FLAT",
+      "FLAT 180x20",
+      "PASS"
+    ],
+    [
+      "Europe · FLAT",
+      "FLAT 230x25",
+      "PASS"
+    ],
+    [
+      "Europe · HEA",
+      "HEA 100",
+      "PASS"
+    ],
+    [
+      "Europe · HEA",
+      "HEA 340",
+      "PASS"
+    ],
+    [
+      "Europe · HEA",
+      "HEA 1000",
+      "PASS"
+    ],
+    [
+      "Europe · HEB",
+      "HEB 100",
+      "PASS"
+    ],
+    [
+      "Europe · HEB",
+      "HEB 340",
+      "PASS"
+    ],
+    [
+      "Europe · HEB",
+      "HEB 1000",
+      "PASS"
+    ],
+    [
+      "Europe · HEM",
+      "HEM 100",
+      "PASS"
+    ],
+    [
+      "Europe · HEM",
+      "HEM 340",
+      "PASS"
+    ],
+    [
+      "Europe · HEM",
+      "HEM 1000",
+      "PASS"
+    ],
+    [
+      "Europe · IPE",
+      "IPE 80",
+      "PASS"
+    ],
+    [
+      "Europe · IPE",
+      "IPE 270",
+      "PASS"
+    ],
+    [
+      "Europe · IPE",
+      "IPE 600",
+      "PASS"
+    ],
+    [
+      "Europe · IPN",
+      "IPN 80",
+      "PASS"
+    ],
+    [
+      "Europe · IPN",
+      "IPN 280",
+      "PASS"
+    ],
+    [
+      "Europe · IPN",
+      "IPN 600",
+      "PASS"
+    ],
+    [
+      "Europe · L",
+      "L 50x30x4",
+      "PASS"
+    ],
+    [
+      "Europe · L",
+      "L 100x65x11",
+      "PASS"
+    ],
+    [
+      "Europe · L",
+      "L 200x100x16",
+      "PASS"
+    ],
+    [
+      "Europe · L-EQ",
+      "L 40x40x4",
+      "PASS"
+    ],
+    [
+      "Europe · L-EQ",
+      "L 110x110x10",
+      "PASS"
+    ],
+    [
+      "Europe · L-EQ",
+      "L 200x200x26",
+      "PASS"
+    ],
+    [
+      "Europe · RHS-CF",
+      "RHS 20x10x2",
+      "PASS"
+    ],
+    [
+      "Europe · RHS-CF",
+      "RHS 120x100x6",
+      "PASS"
+    ],
+    [
+      "Europe · RHS-CF",
+      "RHS 400x300x16",
+      "PASS"
+    ],
+    [
+      "Europe · RHS-HF",
+      "RHS 50x30x2.6",
+      "PASS"
+    ],
+    [
+      "Europe · RHS-HF",
+      "RHS 180x60x5",
+      "PASS"
+    ],
+    [
+      "Europe · RHS-HF",
+      "RHS 500x300x20",
+      "PASS"
+    ],
+    [
+      "Europe · SHS-CF",
+      "SHS 15x15x2",
+      "PASS"
+    ],
+    [
+      "Europe · SHS-CF",
+      "SHS 140x140x12.5",
+      "PASS"
+    ],
+    [
+      "Europe · SHS-CF",
+      "SHS 600x600x20",
+      "PASS"
+    ],
+    [
+      "Europe · SHS-HF",
+      "SHS 40x40x2.6",
+      "PASS"
+    ],
+    [
+      "Europe · SHS-HF",
+      "SHS 130x130x8.8",
+      "PASS"
+    ],
+    [
+      "Europe · SHS-HF",
+      "SHS 400x400x20",
+      "PASS"
+    ],
+    [
+      "Europe · UPE",
+      "UPE 80",
+      "PASS"
+    ],
+    [
+      "Europe · UPE",
+      "UPE 220",
+      "PASS"
+    ],
+    [
+      "Europe · UPE",
+      "UPE 400",
+      "PASS"
+    ],
+    [
+      "Europe · UPN",
+      "UPN 50",
+      "PASS"
+    ],
+    [
+      "Europe · UPN",
+      "UPN 220",
+      "PASS"
+    ],
+    [
+      "Europe · UPN",
+      "UPN 400",
+      "PASS"
+    ],
+    [
+      "Europe · T Equal Flange",
+      "T 30",
+      "PASS"
+    ],
+    [
+      "Europe · T Equal Flange",
+      "T 70",
+      "PASS"
+    ],
+    [
+      "Europe · T Equal Flange",
+      "T 140",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Economical",
+      "5Э",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Economical",
+      "20Э",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Economical",
+      "40Э",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Light",
+      "12Л",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Light",
+      "22Л",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Light",
+      "30Л",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Parallel",
+      "5П",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Parallel",
+      "18аП",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Parallel",
+      "40П",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Special",
+      "8С",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Special",
+      "20С",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Special",
+      "30Сб",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Tapered",
+      "5У",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Tapered",
+      "18аУ",
+      "PASS"
+    ],
+    [
+      "GOST · Channels Tapered",
+      "40У",
+      "PASS"
+    ],
+    [
+      "GOST · CHS Seamless",
+      "20x2.5",
+      "PASS"
+    ],
+    [
+      "GOST · CHS Seamless",
+      "159x16",
+      "PASS"
+    ],
+    [
+      "GOST · CHS Seamless",
+      "550x75",
+      "PASS"
+    ],
+    [
+      "GOST · CHS Welded",
+      "10x1",
+      "PASS"
+    ],
+    [
+      "GOST · CHS Welded",
+      "127x4.5",
+      "PASS"
+    ],
+    [
+      "GOST · CHS Welded",
+      "1420x32",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Angles Equal",
+      "36x36x3 R4",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Angles Equal",
+      "80x80x5 R10",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Angles Equal",
+      "160x160x4 R10",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Angles Unequal",
+      "32x25x2 R3",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Angles Unequal",
+      "90x70x4 R6",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Angles Unequal",
+      "180x140x6 R9",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Channel Equal",
+      "25x26x2 R5",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Channel Equal",
+      "90x115x5 R12",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Channel Equal",
+      "410x65x6 R9",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Channel Unequal",
+      "32x22x12x3 R5",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Channel Unequal",
+      "70x80x50x4 R6",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Channel Unequal",
+      "300x80x40x5 R7",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Z",
+      "40x32x2 R5",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Z",
+      "80x40x2 R5",
+      "PASS"
+    ],
+    [
+      "GOST · Cold Formed Z",
+      "340x50x3 R4",
+      "PASS"
+    ],
+    [
+      "GOST · Flat Bars",
+      "10x5",
+      "PASS"
+    ],
+    [
+      "GOST · Flat Bars",
+      "75x9",
+      "PASS"
+    ],
+    [
+      "GOST · Flat Bars",
+      "200x60",
+      "PASS"
+    ],
+    [
+      "GOST · Hot Rolled Angles Equal",
+      "20x20x3",
+      "PASS"
+    ],
+    [
+      "GOST · Hot Rolled Angles Equal",
+      "90x90x9",
+      "PASS"
+    ],
+    [
+      "GOST · Hot Rolled Angles Equal",
+      "250x250x35",
+      "PASS"
+    ],
+    [
+      "GOST · Hot Rolled Angles Unequal",
+      "25x16x3",
+      "PASS"
+    ],
+    [
+      "GOST · Hot Rolled Angles Unequal",
+      "80x60x6",
+      "PASS"
+    ],
+    [
+      "GOST · Hot Rolled Angles Unequal",
+      "200x125x16",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Additional",
+      "10ДК0",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Additional",
+      "35ДБ4",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Additional",
+      "100ДБ3",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Bearing Pile",
+      "13С1",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Bearing Pile",
+      "32С2",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Bearing Pile",
+      "40С3",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Column",
+      "15К1",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Column",
+      "30К15",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Column",
+      "40К19",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Normal",
+      "10Б1",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Normal",
+      "40Б1",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Normal",
+      "70Б4",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Tapered",
+      "10У",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Tapered",
+      "27У",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Tapered",
+      "60У",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Wide Flange",
+      "20Ш0",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Wide Flange",
+      "40Ш7",
+      "PASS"
+    ],
+    [
+      "GOST · I/H Wide Flange",
+      "100Ш4",
+      "PASS"
+    ],
+    [
+      "GOST · RHS",
+      "50x25x2",
+      "PASS"
+    ],
+    [
+      "GOST · RHS",
+      "160x140x5.5",
+      "PASS"
+    ],
+    [
+      "GOST · RHS",
+      "400x200x12",
+      "PASS"
+    ],
+    [
+      "GOST · Round Bars",
+      "5",
+      "PASS"
+    ],
+    [
+      "GOST · Round Bars",
+      "54",
+      "PASS"
+    ],
+    [
+      "GOST · Round Bars",
+      "270",
+      "PASS"
+    ],
+    [
+      "GOST · SHS",
+      "40x40x2",
+      "PASS"
+    ],
+    [
+      "GOST · SHS",
+      "120x120x8",
+      "PASS"
+    ],
+    [
+      "GOST · SHS",
+      "300x300x12",
+      "PASS"
+    ],
+    [
+      "GOST · Square Bars",
+      "6",
+      "PASS"
+    ],
+    [
+      "GOST · Square Bars",
+      "45",
+      "PASS"
+    ],
+    [
+      "GOST · Square Bars",
+      "200",
+      "PASS"
+    ],
+    [
+      "Japan · JIS C",
+      "C 75x40x5",
+      "PASS"
+    ],
+    [
+      "Japan · JIS C",
+      "C 200x90x8",
+      "PASS"
+    ],
+    [
+      "Japan · JIS C",
+      "C 380x100x13⁄20",
+      "PASS"
+    ],
+    [
+      "Japan · JIS H",
+      "H 100x50x5⁄7",
+      "PASS"
+    ],
+    [
+      "Japan · JIS H",
+      "H 346x174x6⁄9",
+      "PASS"
+    ],
+    [
+      "Japan · JIS H",
+      "H 900x300x16⁄28",
+      "PASS"
+    ],
+    [
+      "Japan · JIS I",
+      "I 100x75x5⁄8",
+      "PASS"
+    ],
+    [
+      "Japan · JIS I",
+      "I 300x150x10⁄18.5",
+      "PASS"
+    ],
+    [
+      "Japan · JIS I",
+      "I 600x190x16⁄35",
+      "PASS"
+    ],
+    [
+      "Japan · JIS L",
+      "L 20x20x3",
+      "PASS"
+    ],
+    [
+      "Japan · JIS L",
+      "L 100x100x10",
+      "PASS"
+    ],
+    [
+      "Japan · JIS L",
+      "L 200x200x25",
+      "PASS"
+    ],
+    [
+      "Japan · JIS T",
+      "T 50x50x4⁄6",
+      "PASS"
+    ],
+    [
+      "Japan · JIS T",
+      "T 103x101x6.5⁄11",
+      "PASS"
+    ],
+    [
+      "Japan · JIS T",
+      "T 100x204x12⁄12",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL28c",
+      "42x180",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL28c",
+      "42x270",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL28c",
+      "66x315",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL30c",
+      "90x180",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL30c",
+      "140x315",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL30c",
+      "115x630",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL30h",
+      "90x90",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL30h",
+      "140x140",
+      "PASS"
+    ],
+    [
+      "Nordic · Glulam GL30h",
+      "165x165",
+      "PASS"
+    ],
+    [
+      "Nordic · Timber Planed",
+      "15x21",
+      "PASS"
+    ],
+    [
+      "Nordic · Timber Planed",
+      "28x95",
+      "PASS"
+    ],
+    [
+      "Nordic · Timber Planed",
+      "70x220",
+      "PASS"
+    ],
+    [
+      "Nordic · Timber Sawn",
+      "19x25",
+      "PASS"
+    ],
+    [
+      "Nordic · Timber Sawn",
+      "75x125",
+      "PASS"
+    ],
+    [
+      "Nordic · Timber Sawn",
+      "100x250",
+      "PASS"
+    ],
+    [
+      "UK · BS CHS",
+      "CHS 42.4x3.2",
+      "PASS"
+    ],
+    [
+      "UK · BS CHS",
+      "CHS 219.1x5.0",
+      "PASS"
+    ],
+    [
+      "UK · BS CHS",
+      "CHS 508x17.5",
+      "PASS"
+    ],
+    [
+      "UK · BS EA",
+      "EA 20x20x3",
+      "PASS"
+    ],
+    [
+      "UK · BS EA",
+      "EA 80x80x6",
+      "PASS"
+    ],
+    [
+      "UK · BS EA",
+      "EA 250x250x35",
+      "PASS"
+    ],
+    [
+      "UK · BS PFC",
+      "PFC 100x50x10",
+      "PASS"
+    ],
+    [
+      "UK · BS PFC",
+      "PFC 230x75x26",
+      "PASS"
+    ],
+    [
+      "UK · BS PFC",
+      "PFC 430x100x64",
+      "PASS"
+    ],
+    [
+      "UK · BS RHS",
+      "RHS 50x30x3.2",
+      "PASS"
+    ],
+    [
+      "UK · BS RHS",
+      "RHS 200x150x10.0",
+      "PASS"
+    ],
+    [
+      "UK · BS RHS",
+      "RHS 500x300x17.5",
+      "PASS"
+    ],
+    [
+      "UK · BS SHS",
+      "SHS 40x40x3.2",
+      "PASS"
+    ],
+    [
+      "UK · BS SHS",
+      "SHS 150x150x12.5",
+      "PASS"
+    ],
+    [
+      "UK · BS SHS",
+      "SHS 400x400x17.5",
+      "PASS"
+    ],
+    [
+      "UK · BS UA",
+      "UA 30x20x3",
+      "PASS"
+    ],
+    [
+      "UK · BS UA",
+      "UA 100x50x8",
+      "PASS"
+    ],
+    [
+      "UK · BS UA",
+      "UA 200x150x18",
+      "PASS"
+    ],
+    [
+      "UK · BS UB",
+      "UB 127x76x13",
+      "PASS"
+    ],
+    [
+      "UK · BS UB",
+      "UB 533x165x66",
+      "PASS"
+    ],
+    [
+      "UK · BS UB",
+      "UB 1016x305x487",
+      "PASS"
+    ],
+    [
+      "UK · BS UBP",
+      "UBP 203x203x45",
+      "PASS"
+    ],
+    [
+      "UK · BS UBP",
+      "UBP 305x305x110",
+      "PASS"
+    ],
+    [
+      "UK · BS UBP",
+      "UBP 356x368x174",
+      "PASS"
+    ],
+    [
+      "UK · BS UC",
+      "UC 152x152x23",
+      "PASS"
+    ],
+    [
+      "UK · BS UC",
+      "UC 305x305x97",
+      "PASS"
+    ],
+    [
+      "UK · BS UC",
+      "UC 356x406x634",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 C",
+      "C3X3.5",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 C",
+      "C8X11.5",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 C",
+      "C15X50",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HP",
+      "HP8X36",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HP",
+      "HP14X117",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HP",
+      "HP18X204",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HSS Rect",
+      "HSS1-1⁄2X1-1⁄2X1⁄8",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HSS Rect",
+      "HSS10X8X3⁄16",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HSS Rect",
+      "HSS34X10X1",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HSS Round",
+      "HSS1.660X0.140",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HSS Round",
+      "HSS9.625X0.250",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 HSS Round",
+      "HSS28.000X1.000",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 L",
+      "L2X2X1⁄8",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 L",
+      "L5X3-1⁄2X1⁄4",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 L",
+      "L12X12X1-3⁄8",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 M",
+      "M3X2.9",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 M",
+      "M10X8",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 M",
+      "M12.5X12.4",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 MC",
+      "MC3X7.1",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 MC",
+      "MC10X22",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 MC",
+      "MC18X58",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 MT",
+      "MT3X1.85",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 MT",
+      "MT5X3.75",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 MT",
+      "MT6.25X6.2",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 S",
+      "S3X5.7",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 S",
+      "S12X50",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 S",
+      "S24X121",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 ST",
+      "ST1.5X2.85",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 ST",
+      "ST6X25",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 ST",
+      "ST12X60.5",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 W",
+      "W4X13",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 W",
+      "W21X101",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 W",
+      "W44X408",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 WT",
+      "WT3X4.25",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 WT",
+      "WT12X88",
+      "PASS"
+    ],
+    [
+      "USA · AISC 16 WT",
+      "WT22X204",
+      "PASS"
+    ],
+    [
+      "USA · Aluminium AA Channel",
+      "2x1x0.13x0.13",
+      "PASS"
+    ],
+    [
+      "USA · Aluminium AA Channel",
+      "7x2.75x0.17x0.29",
+      "PASS"
+    ],
+    [
+      "USA · Aluminium AA Channel",
+      "12x5x0.35x0.62",
+      "PASS"
+    ],
+    [
+      "USA · Aluminium AA I-Beam",
+      "3x2.5x0.13x0.2",
+      "PASS"
+    ],
+    [
+      "USA · Aluminium AA I-Beam",
+      "7x4.5x0.23x0.38",
+      "PASS"
+    ],
+    [
+      "USA · Aluminium AA I-Beam",
+      "12x7x0.31x0.62",
+      "PASS"
+    ],
+    [
+      "USA · ASME Pipe Stainless",
+      "NPS 0.125 · 10S",
+      "PASS"
+    ],
+    [
+      "USA · ASME Pipe Stainless",
+      "NPS 5 · XS, 80S",
+      "PASS"
+    ],
+    [
+      "USA · ASME Pipe Stainless",
+      "NPS 48 · XS",
+      "PASS"
+    ],
+    [
+      "USA · ASME Pipe Steel",
+      "NPS 0.125 · 10",
+      "PASS"
+    ],
+    [
+      "USA · ASME Pipe Steel",
+      "NPS 12 · 20",
+      "PASS"
+    ],
+    [
+      "USA · ASME Pipe Steel",
+      "NPS 48 · STD",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Boards Dry",
+      "0.375x2",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Boards Dry",
+      "0.75x8",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Boards Dry",
+      "1.5x16",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Boards Green",
+      "0.375x2",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Boards Green",
+      "0.75x8",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Boards Green",
+      "1.5x16",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Dimension Dry",
+      "2x2",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Dimension Dry",
+      "4x6",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Dimension Dry",
+      "4.5x16",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Dimension Green",
+      "2x2",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Dimension Green",
+      "4x6",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Dimension Green",
+      "4.5x16",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Timbers Dry",
+      "5x5",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Timbers Dry",
+      "8x13",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Timbers Dry",
+      "16x16",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Timbers Green",
+      "5x5",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Timbers Green",
+      "8x13",
+      "PASS"
+    ],
+    [
+      "USA · PS20 Timbers Green",
+      "16x16",
+      "PASS"
+    ],
+    [
+      "path",
+      "[[0, 0, 0], [1000, 0, 0], [1000, 1000, 0]]",
+      "PASS"
+    ],
+    [
+      "path",
+      "[[0, 0, 0], [1000, 0, 0], [1000, 1000, 0], [0, 1000, 0]]",
+      "PASS"
+    ],
+    [
+      "path",
+      "[[0, 0, 0], [1000, 1000, 1000]]",
+      "PASS"
+    ],
+    [
+      "hollow stamp",
+      "PASS"
+    ],
+    [
+      "revolve",
+      "PASS"
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+# BlackFox Profile Builder · SketchUp 1.0.0
+
+A free, open-source Ruby extension for SketchUp. No account, network, subscription, payment or separate runtime required.
+
+## Install (Windows/macOS)
+
+1. Open SketchUp. In **Extensions → Extension Manager**, choose **Install Extension** and select **BlackFox_Profile_Builder_SketchUp_1.0.0.rbz**.
+2. Open **Extensions → Profile Builder** or its I-section toolbar command.
+3. On first launch the catalog opens at Europe · CHS-CF, CHS 21.3x1.5. The dialog remembers its working settings while SketchUp stays open.
+
+The extension uses the native Ruby API and HtmlDialog (SketchUp 2017+). Modern SketchUp 2022+ uses EntitiesBuilder; the legacy construction branch targets older Ruby API versions. Tested on SketchUp 2026 (26.1.189). Older releases are targeted, not yet tested.
+
+## Build and edit
+
+- Select a library and profile; use the live cross-section preview. Its orange dot marks the placement/path origin, including changes to the anchor, rotation, mirroring, and offsets. All dimensions in the dialog are millimetres and converted to SketchUp's internal inches, regardless of model display units.
+- **Pick two points:** click start and end to build immediately. You can also type absolute coordinates such as `[0,0,0]`, relative coordinates such as `<2m,0,0>`, or an exact length in Measurements; press Enter to accept each entry. Right/Left/Up lock red/green/blue axes; Down clears the lock; Esc cancels. **Build on selection:** select connected native edges (or an arc/curve). **Build straight:** along active context X from origin.
+- Closed profiles produce native SketchUp face/edge groups with cap holes; closed paths are supported. Open profiles create open surfaces rather than fake solids. Curved outlines are segmented as SketchUp requires; smooth seams can be hardened or softened from the Members tab without entering the group.
+- Set placement point, scale, dimensions, offset, rotation, tag, material, and mark. Stamp or revolve around an axis. Use positive radial clearance for profiles that would pinch or intersect the axis.
+- Use Members to read/apply a selected member's settings, replace the path, extend/shorten or split it. Native group axes follow the first segment; group geometry is scaled internally for SketchUp's small-face tolerance without changing physical finished dimensions.
+- Assemblies build rails and repeat native SKP components along a selected chain; recipes can be saved and loaded. Quantities report length, actual native surface area/volume, calculated mass and cost, with CSV export.
+- Save a selected planar face to a custom JSON library; register/remove local custom files. Library registrations persist between sessions. Custom libraries do not change the bundled catalog.
+
+## Build from source
+
+Zip the contents of the Source directory (the root Ruby loader and its identically named support folder) and give the ZIP the .rbz extension. Install the RBZ with Extension Manager. Fork and modify the code under GPL-3.0-only; preserve the data-source notices.
+
+## Catalog and rights
+
+10,531 profiles across 83 libraries, identical to the final IngeTrazo public catalog. Documented geometric reference data and applicable source and license notices are included. Independently generated CAD outlines are not certified structural design data. Verify nominal dimensions, tolerances, material and suitability against the applicable standard. The software is GPL-3.0-only; independent catalog data is governed by its accompanying notices.
+
+## Verification
+
+- All 10,531 catalog entries passed contour and sweep math. 254 real SketchUp native geometry cases passed, with zero failures. A precision two-point build was verified in the live public UI. See Verification/ for test scripts and logs.
+
+Created by David Mavrov, with development assistance from ChatGPT (OpenAI). Version 1.0.0.
