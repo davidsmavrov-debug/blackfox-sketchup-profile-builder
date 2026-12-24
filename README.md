@@ -28,6 +28,8 @@ Zip the contents of the Source directory (the root Ruby loader and its identical
 
 10,531 profiles across 83 libraries, identical to the final IngeTrazo public catalog. Documented geometric reference data and applicable source and license notices are included. Independently generated CAD outlines are not certified structural design data. Verify nominal dimensions, tolerances, material and suitability against the applicable standard. The software is GPL-3.0-only; independent catalog data is governed by its accompanying notices.
 
+**MetalGuide terms of use (checked 24 December 2026):** [MetalGuide's GOST catalog](https://metalguide.ru/sortament) identifies its tables as numeric values from the underlying standards. We used nominal dimensional values and reference areas/masses to generate new CAD outlines; we did not copy the site's drawings, text, layout or software. The pages inspected, including the site's [published privacy-policy draft](https://metalguide.ru/politika-konfidencialnosti), did not disclose an explicit licence or redistribution terms for the compiled tables. No permission or open-data licence for MetalGuide's compilation is claimed. The GPL licence covers BlackFox's original code and contributions, not third-party rights; the GOST standard references and MetalGuide attribution are retained in the accompanying `Standardized SOURCES.md`.
+
 ## Verification
 
 - All 10,531 catalog entries passed contour and sweep math. 254 real SketchUp native geometry cases passed, with zero failures. A precision two-point build was verified in the live public UI. See Verification/ for test scripts and logs.
