@@ -96,7 +96,7 @@ module BlackFox
               (0...(a.length-(open ? 1 : 0))).each do |j|
                 k=(j+1)%a.size
                 poly=[a[j],a[k],b[k],b[j]]
-                poly=poly.each_with_object([]){|p,arr|arr<<p unless arr.any?{|q|p.distance(q)<1e-7}}
+                poly=poly.each_with_object([]){|p,arr|arr<<p unless arr.any?{|q|p.distance(q).to_f<1e-7}}
                 next if poly.length<3
                 if poly.size==4
                   n=(poly[1]-poly[0]).cross(poly[2]-poly[0])
@@ -177,29 +177,93 @@ module BlackFox
           g.erase! if g.valid?;raise
         end
       end
-      def revolve(ents,detail,settings,start,finish,sweep=360,segments=72)
-        a=unit(vsub(finish,start)); side,_,_=frame(a)
-        rings=Catalog.transformed(detail,settings); l,b,_,_=Catalog.bounds(rings)
-        radial_gap=Float(settings.fetch('radial_gap',0));raise ArgumentError,'Radial clearance must be nonnegative' unless radial_gap.finite? && radial_gap>=0
-        raise ArgumentError,'Revolution angle must be greater than zero and at most 360 degrees' unless sweep>0 && sweep<=360
-        closed=(sweep-360).abs<1e-7; segments=[[segments.to_i,8].max,360].min
-        # Profile tangent is radial along X and vertical along Y. Reverse to orient the side faces.
+      # Axis clearance is measured from the innermost transformed boundary (mm).
+      # Zero may form a valid solid along an axis edge. An isolated axis touch,
+      # however, can pinch the vertex fan or create faces too small for SketchUp.
+      def revolve_vertex_fans?(group)
+        vertices=group.entities.grep(Sketchup::Edge).flat_map(&:vertices).uniq
+        vertices.all? do |vertex|
+          edges=vertex.edges
+          faces=edges.flat_map(&:faces).uniq
+          next false if faces.empty?
+          neighbors=Hash.new{|h,k|h[k]=[]}
+          edges.each do |edge|
+            adjacent=edge.faces
+            next unless adjacent.size==2
+            neighbors[adjacent[0]] << adjacent[1]
+            neighbors[adjacent[1]] << adjacent[0]
+          end
+          seen={faces.first=>true}; queue=[faces.first]
+          until queue.empty?
+            neighbors[queue.pop].each do |face|
+              next if seen[face]
+              seen[face]=true
+              queue << face
+            end
+          end
+          seen.size==faces.size
+        end
+      end
+      def revolve_geometry(ents,detail,settings,a,side,rings,l,b,start,sweep,segments,gap)
+        closed=(sweep-360).abs<1e-7
         g=ents.add_group
         begin
           ss=(segments+(closed ? 0 : 1)).times.map do |i|
             t=sweep*Math::PI/180*i.to_f/segments
             radial=vadd(mul(side,Math.cos(t)),mul(cross(a,side),Math.sin(t)))
-            rings.map{|r|r.reverse.map{|x,y|vadd(mul(a,y-b),mul(radial,x-l+radial_gap))}}
+            rings.map{|r|r.reverse.map{|x,y|vadd(mul(a,y-b),mul(radial,x-l+gap))}}
           end
-          # Collapse shared axis vertices; skip zero area side strips.
           local=localizer([0,0,0],[[1,0,0],[0,1,0],[0,0,1]])
           stitch(g.entities,ss.map{|st|st.map{|r|r.map(&local)}},closed,detail['open'])
-          raise ArgumentError,'Revolution did not form a solid; try a different axis/profile' if !detail['open'] && !g.manifold?
+          if !detail['open'] && (!g.manifold? || (gap.zero? && !revolve_vertex_fans?(g)))
+            raise ArgumentError,'Revolution did not form a closed solid'
+          end
           g.transformation=Geom::Transformation.translation(point3(start).to_a)*Geom::Transformation.scaling(1.0/FACTOR)
           decorate(g,detail,settings)
+          g
         rescue Exception
           g.erase! if g.valid?;raise
         end
+      end
+      def revolve(ents,detail,settings,start,finish,sweep=360,segments=72)
+        a=unit(vsub(finish,start)); side,_,_=frame(a)
+        rings=Catalog.transformed(detail,settings); l,b,r,_=Catalog.bounds(rings)
+        raise ArgumentError,'Revolve needs finite profile coordinates' unless rings.flatten(1).all?{|x,y|x.finite? && y.finite?}
+        gap=Float(settings.fetch('radial_gap',0))
+        raise ArgumentError,'Axis clearance must be finite and nonnegative' unless gap.finite? && gap>=0
+        sweep=Float(sweep)
+        raise ArgumentError,'Revolution angle must be greater than zero and at most 360 degrees' unless sweep.finite? && sweep>0 && sweep<=360
+        segments=[[segments.to_i,8].max,360].min
+        # Snap only numerical residue on the intended axis. SketchUp's Length
+        # comparison uses geometric tolerance; exact float distance is used in stitch.
+        epsilon=[(r-l).abs,1.0].max*1e-10
+        rings=rings.map{|ring|ring.map{|x,y|[(x-l).abs<=epsilon ? l : x,y]}}
+        requested=gap
+        begin
+          g=revolve_geometry(ents,detail,settings,a,side,rings,l,b,start,sweep,segments,gap)
+        rescue ArgumentError=>error
+          # Never modify an explicitly positive dimension. Only a zero that fails
+          # may use automatic clearance; users can switch it off for strict zero.
+          if gap.zero? && !detail['open']
+            unless settings.fetch('auto_radial_gap',true)
+              raise ArgumentError,"Zero axis clearance cannot form a closed solid. Enter a positive clearance or enable Auto clearance. (#{error.message})"
+            end
+            chord=Math.sin(sweep*Math::PI/360/segments)*2
+            gap=([(r-l).abs*0.02,0.01/chord].max*1000).ceil/1000.0
+            begin
+              g=revolve_geometry(ents,detail,settings,a,side,rings,l,b,start,sweep,segments,gap)
+            rescue ArgumentError=>retry_error
+              raise ArgumentError,"Automatic axis clearance of #{gap} mm was insufficient. Enter a larger positive clearance or reduce segment count. (#{retry_error.message})"
+            end
+          elsif gap>0
+            raise ArgumentError,"Revolution could not be built with the requested #{gap} mm axis clearance. Check profile, clearance or segment count. (#{error.message})"
+          else
+            raise
+          end
+        end
+        g.set_attribute(DICT,'revolve_requested_gap_mm',requested)
+        g.set_attribute(DICT,'revolve_actual_gap_mm',gap)
+        g
       end
       def selected_path(selection)
         edges=selection.grep(Sketchup::Edge)

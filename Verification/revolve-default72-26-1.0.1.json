@@ -1,0 +1,111 @@
+{
+  "status": "finished",
+  "version": "26.1.189",
+  "ruby": "3.2.2",
+  "results": [
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "segments": 72,
+      "status": "PASS",
+      "actual_gap": 0.0,
+      "notice": "Profile revolved (axis clearance: 0.0 mm)"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "test": "straight",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "test": "miter",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "test": "3d",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "test": "stamp",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "segments": 72,
+      "status": "PASS",
+      "actual_gap": 0.0,
+      "notice": "Profile revolved (axis clearance: 0.0 mm)"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "test": "straight",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "test": "miter",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "test": "3d",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "test": "stamp",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "segments": 72,
+      "status": "PASS",
+      "actual_gap": 0.0,
+      "notice": "Profile revolved (axis clearance: 0.0 mm)"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "test": "straight",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "test": "miter",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "test": "3d",
+      "status": "PASS"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "test": "stamp",
+      "status": "PASS"
+    }
+  ],
+  "passed": 15,
+  "failures": []
+}

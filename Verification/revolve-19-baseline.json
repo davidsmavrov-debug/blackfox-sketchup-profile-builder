@@ -1,0 +1,185 @@
+{
+  "status": "partial baseline stopped after reproducing failure",
+  "passed": 8,
+  "failed": 9,
+  "results": [
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 343736.10754975374
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 343736.1075497535
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 343736.1075497519
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1373308.899644657
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1373308.899644655
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1373308.899644661
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 282994.6651987116
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 369067.24049722607
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Duplicate points in array"
+    }
+  ]
+}

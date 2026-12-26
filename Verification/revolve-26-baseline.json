@@ -1,0 +1,385 @@
+{
+  "status": "complete public matrix",
+  "passed": 18,
+  "failed": 18,
+  "results": [
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 343736.10754975345
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 343736.1075497528
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 343736.10754975176
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1373308.8996446556
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1373308.8996446568
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "CHS",
+      "profile": "CHS 114.3x8",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1373308.8996446645
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Points are not planar"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 282994.66519871145
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 369067.2404972258
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 369067.2404972251
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Points are not planar"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1130632.1440586254
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1474512.9033870138
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "RHS",
+      "profile": "RHS 120x100x6",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 1474512.9033869945
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Points are not planar"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 850125.7240793883
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 970592.4835601012
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 90,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 970592.483560098
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Points are not planar"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 360,
+      "rotation": 0,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 3396457.913651384
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 360,
+      "rotation": 45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 3877751.7587626427
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 0,
+      "status": "FAIL",
+      "error": "Revolution did not form a solid; try a different axis/profile"
+    },
+    {
+      "edition": "Public",
+      "family": "SHS",
+      "profile": "SHS 140x140x12.5",
+      "sweep": 360,
+      "rotation": -45,
+      "requested_gap": 25,
+      "status": "PASS",
+      "actual_gap": 24.999999999999996,
+      "volume": 3877751.7587626455
+    }
+  ]
+}

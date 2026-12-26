@@ -1,14 +1,14 @@
-# BlackFox Profile Builder · SketchUp 1.0.0
+# BlackFox Profile Builder · SketchUp 1.0.1
 
 A free, open-source Ruby extension for SketchUp. No account, network, subscription, payment or separate runtime required.
 
 ## Install (Windows/macOS)
 
-1. Open SketchUp. In **Extensions → Extension Manager**, choose **Install Extension** and select [BlackFox_Profile_Builder_SketchUp_1.0.0-review2.rbz](https://github.com/davidsmavrov-debug/blackfox-sketchup-profile-builder/releases/tag/v1.0.0-review2).
+1. Open SketchUp. In **Extensions → Extension Manager**, choose **Install Extension** and select [BlackFox_Profile_Builder_SketchUp_1.0.1.rbz](https://github.com/davidsmavrov-debug/blackfox-sketchup-profile-builder/releases/tag/v1.0.1).
 2. Open **Extensions → Profile Builder** or its I-section toolbar command.
 3. On first launch the catalog opens at Europe · CHS-CF, CHS 21.3x1.5. The dialog remembers its working settings while SketchUp stays open.
 
-The extension uses the native Ruby API and HtmlDialog (SketchUp 2017+). Modern SketchUp 2022+ uses EntitiesBuilder; the legacy construction branch targets older Ruby API versions. Tested on SketchUp 2026 (26.1.189). Older releases are targeted, not yet tested.
+The extension uses the native Ruby API and HtmlDialog (SketchUp 2017+). Modern SketchUp 2022+ uses EntitiesBuilder; the legacy construction branch targets older Ruby API versions. Native geometry tested on SketchUp 2019 (19.1.174) and SketchUp 2026 (26.1.189), both on Windows. Other target releases and macOS have not been independently tested.
 
 ## Build and edit
 
@@ -34,4 +34,10 @@ Zip the contents of the Source directory (the root Ruby loader and its identical
 
 - All 10,531 catalog entries passed contour and sweep math. 254 real SketchUp native geometry cases passed, with zero failures. A precision two-point build was verified in the live public UI. See Verification/ for test scripts and logs.
 
-Created by David Mavrov, with development assistance from ChatGPT (OpenAI). Version 1.0.0.
+Created by David Mavrov, with development assistance from ChatGPT (OpenAI). Version 1.0.1.
+
+
+### Revolve axis clearance (1.0.1)
+Axis clearance is the nonnegative distance from the innermost transformed section boundary to the chosen axis, in millimetres. Zero is retained when it creates a valid solid. With Auto if zero fails enabled (default), a failed zero-clearance closed section is retried using a small positive clearance; the actual value is reported after creation. Enter a positive distance to keep the specified dimension exactly, or disable Auto if zero fails to require strict zero. No broken or pinched closed solid is retained.
+
+1.0.1 validation: 56 new native cases per host on both SketchUp 2019 and 2026, including default 72-segment 90-degree CHS/RHS/SHS, closed-solid and clearance checks, and existing straight/path/stamp smoke tests. All passed.

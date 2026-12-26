@@ -32,6 +32,11 @@ module BlackFox
         raise
       end
     end
+    def revolve_notice(group)
+      requested=group.get_attribute(Native::DICT,'revolve_requested_gap_mm',0)
+      actual=group.get_attribute(Native::DICT,'revolve_actual_gap_mm',requested)
+      actual>requested ? "Profile revolved (automatic axis clearance: #{actual} mm)" : "Profile revolved (axis clearance: #{actual} mm)"
+    end
     def current_detail(settings)
       Catalog.detail(Catalog.find(settings.fetch('library'),settings.fetch('profile')))
     end
@@ -74,7 +79,7 @@ module BlackFox
             update_selection(g);inform('Section stamped')
           when 'axis'
             g=operation('Revolve profile'){Native.revolve(model.active_entities,detail,settings,*points.first(2),settings.fetch('sweep',360).to_f,settings.fetch('segments',72).to_i)}
-            update_selection(g);inform('Profile revolved')
+            update_selection(g);inform(revolve_notice(g))
           when 'replace'
             replace_member(settings,points,false)
           else
@@ -242,7 +247,7 @@ module BlackFox
           when 'pick_stamp';draw_path(s,'stamp')
           when 'revolve'
             path,closed=Native.selected_path(model.selection);raise ArgumentError,'Select exactly one axis edge' unless path.size==2 && !closed
-            g=operation('Revolve'){Native.revolve(model.active_entities,current_detail(s),s,*path,s.fetch('sweep',360).to_f,s.fetch('segments',72).to_i)};update_selection(g);inform('Profile revolved')
+            g=operation('Revolve'){Native.revolve(model.active_entities,current_detail(s),s,*path,s.fetch('sweep',360).to_f,s.fetch('segments',72).to_i)};update_selection(g);inform(revolve_notice(g))
           when 'pick_axis';draw_path(s,'axis')
           when 'read'
             g=select_groups.first || raise(ArgumentError,'Select a BlackFox member');send_js('restore',Native.meta(g)['settings'])
